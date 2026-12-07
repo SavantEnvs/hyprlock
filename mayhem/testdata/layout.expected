@@ -1,0 +1,43 @@
+global general:hide_cursor = 1
+global general:fail_timeout = 1500
+global general:fractional_scaling = 2
+global animations:enabled = 0
+global auth:pam:enabled = 1
+bezier linear exists=1
+bezier myBezier exists=1
+bezier broken exists=0
+bezier default exists=1
+widgets 2
+widget shape monitor=""
+  border_color: custom ee33ccff ee00ff99 45deg
+  border_size: int 4
+  color: int 4279312947
+  halign: str center
+  onclick: str 
+  position: custom 0px,0px
+  rotate: float 0
+  rounding: int 0
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  size: custom 100px,50%
+  valign: str center
+  xray: int 0
+  zindex: int 0
+widget label monitor="DP-1"
+  color: int 4294901760
+  font_family: str Sans
+  font_size: int 42
+  halign: str left
+  onclick: str 
+  position: custom 10%,-20px
+  rotate: float 12.5
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  text: str Hello $USER
+  text_align: str 
+  valign: str top
+  zindex: int 0

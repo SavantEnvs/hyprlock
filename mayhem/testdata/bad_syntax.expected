@@ -1,0 +1,10 @@
+global general:hide_cursor = 0
+global general:fail_timeout = 2000
+global general:fractional_scaling = 2
+global animations:enabled = 1
+global auth:pam:enabled = 1
+bezier linear exists=1
+bezier myBezier exists=0
+bezier broken exists=0
+bezier default exists=1
+widgets 0

@@ -1,0 +1,14 @@
+plain text
+line one<br/>line two
+attempts: $ATTEMPTS
+$ATTEMPTS[no failures yet] and $ATTEMPTS
+<b>$FAIL</b>
+pam: [$PAMPROMPT] [$PAMFAIL]
+fprint: [$FPRINTPROMPT] [$FPRINTFAIL]
+cmd[update:1000] echo hi
+cmd[update:500:1] date +%s
+cmd[update:abc] echo bad
+cmd[foo:1] echo unknown prop
+cmd[] echo none
+$ATTEMPTS[$LAY]OUT
+layout $LAYOUT

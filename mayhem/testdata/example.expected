@@ -1,0 +1,107 @@
+global general:hide_cursor = 0
+global general:fail_timeout = 2000
+global general:fractional_scaling = 2
+global animations:enabled = 1
+global auth:pam:enabled = 1
+bezier linear exists=1
+bezier myBezier exists=0
+bezier broken exists=0
+bezier default exists=1
+widgets 5
+widget background monitor=""
+  blur_passes: int 3
+  blur_size: int 8
+  brightness: float 0.8172
+  color: int 4279308561
+  contrast: float 0.8917
+  crossfade_time: float -1
+  noise: float 0.0117
+  path: str screenshot
+  reload_cmd: str 
+  reload_time: int -1
+  vibrancy: float 0.1686
+  vibrancy_darkness: float 0.05
+  zindex: int -1
+widget input-field monitor=""
+  bothlock_color: custom 0 0deg
+  capslock_color: custom 0 0deg
+  check_color: custom ee00ff99 eeff6633 120deg
+  check_text: str 
+  dots_center: int 1
+  dots_rounding: int -1
+  dots_size: float 0.25
+  dots_spacing: float 0.3
+  dots_text_format: str 
+  fade_on_empty: int 0
+  fade_timeout: int 2000
+  fail_color: custom eeff6633 eeff0066 39deg
+  fail_text: str $PAMFAIL$FPRINTFAIL
+  font_color: int 4287598479
+  font_family: str Monospace
+  halign: str center
+  hide_input: int 0
+  hide_input_base_color: int 3993042841
+  inner_color: int 0
+  invert_numlock: int 0
+  numlock_color: custom 0 0deg
+  outer_color: custom ee33ccff ee00ff99 45deg
+  outline_thickness: int 3
+  placeholder_text: str Input password...
+  position: custom 0px,-20px
+  rounding: int 15
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  size: custom 20%,5%
+  swap_font_color: int 0
+  valign: str center
+  zindex: int 0
+widget label monitor=""
+  color: int 4294967295
+  font_family: str Monospace
+  font_size: int 90
+  halign: str right
+  onclick: str 
+  position: custom -30px,0px
+  rotate: float 0
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  text: str $TIME
+  text_align: str 
+  valign: str top
+  zindex: int 0
+widget label monitor=""
+  color: int 4294967295
+  font_family: str Monospace
+  font_size: int 25
+  halign: str right
+  onclick: str 
+  position: custom -30px,-150px
+  rotate: float 0
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  text: str cmd[update:60000] date +"%A, %d %B %Y"
+  text_align: str 
+  valign: str top
+  zindex: int 0
+widget label monitor=""
+  color: int 4294967295
+  font_family: str Sans
+  font_size: int 24
+  halign: str center
+  onclick: str hyprctl switchxkblayout all next
+  position: custom 250px,-20px
+  rotate: float 0
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  text: str $LAYOUT[en,ru]
+  text_align: str 
+  valign: str center
+  zindex: int 0
