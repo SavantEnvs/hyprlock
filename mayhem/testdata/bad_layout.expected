@@ -1,0 +1,26 @@
+global general:hide_cursor = 0
+global general:fail_timeout = 2000
+global general:fractional_scaling = 2
+global animations:enabled = 1
+global auth:pam:enabled = 1
+bezier linear exists=1
+bezier myBezier exists=0
+bezier broken exists=0
+bezier default exists=1
+widgets 1
+widget label monitor=""
+  color: int 4294967295
+  font_family: str Sans
+  font_size: int 16
+  halign: str center
+  onclick: str 
+  position: custom 0px,0px
+  rotate: float 0
+  shadow_boost: float 1.2
+  shadow_color: int 4278190080
+  shadow_passes: int 0
+  shadow_size: int 3
+  text: str x
+  text_align: str 
+  valign: str center
+  zindex: int 0

@@ -1,0 +1,14 @@
+plain text|cmd=0|always=0|force=0|every=0
+line one\nline two|cmd=0|always=0|force=0|every=0
+attempts: 0|cmd=0|always=0|force=1|every=0
+no failures yet and 0|cmd=0|always=0|force=1|every=0
+<b></b>|cmd=0|always=0|force=1|every=0
+pam: [] []|cmd=0|always=0|force=1|every=0
+fprint: [] []|cmd=0|always=0|force=1|every=0
+ echo hi|cmd=1|always=1|force=0|every=1000
+ date +%s|cmd=1|always=1|force=1|every=500
+ echo bad|cmd=1|always=1|force=0|every=0
+ echo unknown prop|cmd=1|always=1|force=0|every=0
+ echo none|cmd=1|always=1|force=0|every=0
+(needs compositor)
+(needs compositor)
